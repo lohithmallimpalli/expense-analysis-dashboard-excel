@@ -1,6 +1,6 @@
 # 📊 Expense Dashboard in Microsoft Excel
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## 📌 Project Overview
 
